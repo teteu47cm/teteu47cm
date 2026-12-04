@@ -1,6 +1,6 @@
 # Olá — Matheus Alencar de Araújo
 
-Formação em **Análise e Desenvolvimento de Sistemas (Estácio)** e **Direito**.  
+Formação em **Ciência de Dados (Estácio)** e **Direito**.  
 Estudo e pratica **Dados, Automação e IA** com Python: scraping, APIs, modelagem e fluxos com RAG/agentes.
 
 Buscando **estágio** ou oportunidade júnior nessa área.
