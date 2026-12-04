@@ -5,49 +5,45 @@ Desenvolvo **aplicações web e mobile**, **backends Node**, **automação** e p
 
 Buscando **estágio** ou oportunidade júnior em engenharia de software / dados.
 
-## Repositórios em destaque
+## Galeria dos projetos
 
-### Produtos e interfaces
+### Web e painéis
 
-| Projeto | Descrição |
-|---------|-----------|
-| [**mt-executivo**](https://github.com/teteu47cm/mt-executivo) | App web de corridas executivas — React 19, TypeScript, mapas Leaflet e taxímetro |
-| [**nexus-driver**](https://github.com/teteu47cm/nexus-driver) | Copiloto para motoristas — Flutter, Kotlin (acessibilidade + overlay) e API Node |
-| [**nexus-smtp-sender**](https://github.com/teteu47cm/nexus-smtp-sender) | Painel SMTP em tempo real — Express, WebSockets e Nodemailer |
-| [**nexus-whatsapp-dashboard**](https://github.com/teteu47cm/nexus-whatsapp-dashboard) | Painel multi-instância WhatsApp — Baileys v7 e Socket.IO |
+<p align="center">
+  <a href="https://github.com/teteu47cm/mt-executivo"><img src="https://raw.githubusercontent.com/teteu47cm/mt-executivo/main/docs/images/painel.png" alt="MT Executivo" width="420"/></a>
+  <a href="https://github.com/teteu47cm/nexus-smtp-sender"><img src="https://raw.githubusercontent.com/teteu47cm/nexus-smtp-sender/main/docs/images/painel.png" alt="Nexus SMTP" width="420"/></a>
+</p>
 
-### Mobile e Android
+<p align="center">
+  <a href="https://github.com/teteu47cm/nexus-whatsapp-dashboard"><img src="https://raw.githubusercontent.com/teteu47cm/nexus-whatsapp-dashboard/main/docs/images/painel.png" alt="Nexus WhatsApp" width="420"/></a>
+  <a href="https://github.com/teteu47cm/nexus-driver"><img src="https://raw.githubusercontent.com/teteu47cm/nexus-driver/main/docs/images/painel.png" alt="Nexus Driver Admin" width="420"/></a>
+</p>
 
-| Projeto | Descrição |
-|---------|-----------|
-| [**auto-aceite**](https://github.com/teteu47cm/auto-aceite) | Filtro de ofertas no Android — Kotlin, AccessibilityService e overlays |
+<em>Clique na imagem para abrir o repositório. Demais projetos listados abaixo têm README com capturas ou instruções de build.</em>
 
-### Dados e pesquisa
+### Mobile
 
-| Projeto | Descrição |
-|---------|-----------|
-| [**bet-analytics**](https://github.com/teteu47cm/bet-analytics) | Odds esportivas, Dixon–Coles e backtest walk-forward |
-| [**reverse-engineer-anything**](https://github.com/teteu47cm/reverse-engineer-anything) | Skill e guias REA — engenharia reversa orientada a evidências (MCP/CLI) |
+<p align="center">
+  <a href="https://github.com/teteu47cm/auto-aceite"><img src="https://raw.githubusercontent.com/teteu47cm/auto-aceite/main/docs/images/painel.png" alt="AutoAceite Android" width="320"/></a>
+</p>
 
-### Integrações
+## Repositórios
 
 | Projeto | Descrição |
 |---------|-----------|
-| [**instagram-midia**](https://github.com/teteu47cm/instagram-midia) | Automação e publicação de mídia via API Meta |
+| [**mt-executivo**](https://github.com/teteu47cm/mt-executivo) | Corridas executivas — React 19, mapas e taxímetro |
+| [**nexus-driver**](https://github.com/teteu47cm/nexus-driver) | Copiloto motorista — Flutter, Kotlin, API Node |
+| [**nexus-smtp-sender**](https://github.com/teteu47cm/nexus-smtp-sender) | Painel SMTP em tempo real |
+| [**nexus-whatsapp-dashboard**](https://github.com/teteu47cm/nexus-whatsapp-dashboard) | WhatsApp multi-instância (Baileys v7) |
+| [**auto-aceite**](https://github.com/teteu47cm/auto-aceite) | Filtro de ofertas — Android / Kotlin |
+| [**bet-analytics**](https://github.com/teteu47cm/bet-analytics) | Dixon–Coles e backtest de odds |
+| [**reverse-engineer-anything**](https://github.com/teteu47cm/reverse-engineer-anything) | Skill REA — engenharia reversa com evidências |
+| [**instagram-midia**](https://github.com/teteu47cm/instagram-midia) | Publicação via API Meta |
 
 ## Stack
 
-**Front:** React, TypeScript, Vite, Flutter  
-**Back:** Node.js, Express, WebSockets, JWT  
-**Mobile:** Kotlin, Android SDK, acessibilidade e serviços em foreground  
-**Dados:** Python, pandas, APIs, scraping, modelagem estatística  
-**Ferramentas:** Git, automação, documentação para agentes (skills)
+**Front:** React, TypeScript, Vite, Flutter · **Back:** Node.js, Express, WebSockets · **Mobile:** Kotlin, Android · **Dados:** Python, pandas, modelagem
 
-## Como leio estes projetos
+## Contato
 
-Cada repositório tem README em **português**: o que o projeto faz, como está organizado e como rodar localmente.  
-Prefiro commits pequenos, `.gitignore` rigoroso e **sem segredos** no histórico.
-
----
-
-Issues neste perfil ou nos repositórios acima — fique à vontade para falar sobre estágio, colaboração ou dúvidas técnicas.
+Issues neste perfil ou nos repositórios — estágio, colaboração ou dúvidas técnicas.
